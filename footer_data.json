@@ -1,0 +1,24 @@
+{
+  "news": [
+    "LONE STAR INCREASES DRONE PATROLS IN REDMOND — EXPECT DELAYS",
+    "RENRAKU ARCOLOGY STILL UNDER PARTIAL LOCKDOWN AFTER INCIDENT",
+    "AZTECHNOLOGY ANNOUNCES NEW 'PYRAMID' MATRIX NODE IN DOWNTOWN",
+    "SHADOWLAND REPORTS SPIKE IN 'WILD' AI ACTIVITY NEAR PUYALLUP",
+    "DANTE'S INFERNO HOSTING EXCLUSIVE 'HELL WEEK' EVENT THIS WEEKEND",
+    "GOVERNMENT DENIES RUMORS OF A NEW OTaku UNDERGROUND MOVEMENT",
+    "ARES MACROTECHNOLOGY SHARES DROP AFTER FAULTY CYBERWARE RECALL",
+    "SNOHOMISH FARMLANDS REPORT UNEXPLAINED CROP CIRCLES AGAIN",
+    "NEW MATRIX PROTOCOL 'NEON-7' CAUSING WIDESPREAD GLITCHES"
+  ],
+  "market": {
+    "refreshInterval": 7000,
+    "entries": [
+      { "name": "UCAS",      "change": "+0.8",  "positive": true },
+      { "name": "RENRAKU",   "change": "-2.1",  "positive": false },
+      { "name": "MCT",       "change": "+1.4",  "positive": true },
+      { "name": "ARES",      "change": "-0.7",  "positive": false },
+      { "name": "SHIAWASE",  "change": "+2.3",  "positive": true },
+      { "name": "SAEDER-KRUPP", "change": "+0.5", "positive": true }
+    ]
+  }
+}

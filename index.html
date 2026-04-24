@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Seattle Metroplex | Shadowland Uplink</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <aside id="poi-sidebar" class="panel">
+            <h3 class="glitch-text">> LOCAL_NODES</h3>
+            <div id="poi-list"></div>
+        </aside>
+
+        <main id="map-viewport">
+            <div id="map-container">
+                <svg id="map-svg" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid meet">
+                    </svg>
+                <div id="poi-layer">
+                    </div>
+            </div>
+        </main>
+
+        <aside id="intel-panel" class="panel">
+            <h3 class="glitch-text">> SECTOR_INTEL</h3>
+            <div id="intel-content">Awaiting signal...</div>
+        </aside>
+
+        <footer id="dashboard" class="panel">
+			<div class="hud-left">
+				<div class="hud-item" id="clock">2061.04.23 // 11:48:00</div>
+				<button id="dev-toggle" class="dev-button">X</button>
+			</div>
+
+			<div class="news-ticker-wrap">
+				<div id="news-ticker">INITIALIZING SHADOWLAND FEED...</div>
+			</div>
+
+			<div class="hud-right">
+				<div class="hud-item market" id="market-ticker">MARKET LOADING...</div>
+			</div>
+		</footer>
+
+
+    </div>
+
+    <script src="map_data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
